@@ -1,0 +1,74 @@
+Create a modern web application UI design for a manufacturing ERP system (tape factory) using a clean, professional dashboard style.
+
+🎨 Design Style:
+- Dark sidebar on the left (navy blue / dark gradient)
+- Light main content area (white / light gray)
+- Soft rounded cards with shadows
+- Minimal, modern, clean UI (similar to admin dashboard SaaS)
+- Use icons for each menu
+- Responsive design (desktop + tablet)
+
+📌 Layout:
+1. Left Sidebar Navigation:
+- Logo: "TAPE FACTORY ERP"
+- Menu:
+  - Dashboard
+  - Master Data
+    - Raw Materials (RM)
+    - Finished Goods (FG)
+    - Packaging (PM)
+  - Warehouse
+    - Receive (Inbound)
+    - Issue (Outbound)
+    - Stock Movement
+    - Stock Card
+  - Production
+    - Work Order
+    - Production Screen (Barcode)
+    - Machine Status
+  - QC / Status Control
+  - Reports
+  - User Management
+
+2. Top Bar:
+- Notification bell icon
+- User profile (admin)
+
+3. Main Dashboard Content:
+Create 4 summary cards:
+- Total Products
+- Work Orders in Progress
+- Completed Production
+- Low Stock Alert (highlight in red)
+
+4. Dashboard Sections:
+- Left: “Low Stock Items” panel (table or empty state)
+- Right: “Recent Activities” panel
+
+5. Production Highlight Widget:
+- Show "Jumbo Roll Performance"
+  - Input: 1 Jumbo Roll
+  - Output: Good Units / Scrap
+  - Visual progress or chart
+
+6. Color Theme:
+- Primary: Deep Blue (#0f172a or similar)
+- Accent: Blue / Purple / Orange
+- Alert: Red
+- Background: Light gray
+
+7. UX Details:
+- Hover effects on sidebar
+- Active menu highlight
+- Clean typography
+- Use spacing similar to modern SaaS dashboards
+
+⚙️ Important:
+- This is a UI prototype only (no backend required)
+- Focus on clarity for factory workflow
+- Make it look ready for real business usage
+
+💡 Extra:
+Design should feel like a professional ERP system used in a real factory, not a generic template.
+
+Use a layout similar to modern inventory management dashboards with a left dark sidebar and card-based dashboard like the reference image.

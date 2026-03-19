@@ -1,0 +1,110 @@
+Improve the existing ERP dashboard UI for a tape manufacturing factory. Keep the same overall layout (dark sidebar + light dashboard + card-based design), but enhance it to better reflect a real production environment.
+
+🎯 Goal:
+Make the dashboard feel like a real factory control system, not just an inventory system.
+
+---
+
+🧩 1. Enhance Summary Cards (Top Section)
+
+Replace or extend current cards with:
+
+- Total Products
+- Work Orders In Progress
+- Completed Production
+- Low Stock Alert
+
+➕ Add new cards:
+- Machines Running (e.g., 3/5 active)
+- Today Production Output (e.g., 12,500 rolls)
+- Scrap Today (e.g., 320 kg, highlight in red)
+- Pending QC (items waiting for QC approval)
+
+---
+
+🏭 2. Add "Production Overview" Section (NEW)
+
+Create a new dashboard section showing active production:
+
+- List current Work Orders:
+  - WO-2026-001 → Machine 1 → Status: Running
+  - WO-2026-002 → Machine 2 → Status: Idle
+- Show machine status:
+  - Running / Idle / Maintenance (use color indicators)
+
+Make this section visually similar to a control panel.
+
+---
+
+📊 3. Add "Jumbo Roll Performance" Widget (IMPORTANT)
+
+Create a card/widget that shows:
+
+- Jumbo Roll ID: JR-2026-001
+- Input: 1 roll
+- Output:
+  - Good: 2,850 rolls (green)
+  - Scrap: 150 kg (red)
+
+Optional: add a simple progress bar or visual chart.
+
+---
+
+📦 4. Improve Low Stock Section
+
+Enhance the existing table:
+
+- Add colored progress bars (red/orange)
+- Add action button: "Reorder" or "Create PO"
+- Make status badges more visual (Critical / Low)
+
+---
+
+📋 5. Improve Recent Activities
+
+- Add color-coded icons:
+  - Green = completed production
+  - Blue = inbound stock
+  - Orange = maintenance
+  - Red = issues or alerts
+
+- Improve spacing and readability
+
+---
+
+🧪 6. Add QC Status Summary
+
+Add a small widget or card showing:
+
+- Pending QC
+- QC Passed
+- QC Hold (highlighted)
+
+---
+
+📚 7. Improve Sidebar (Navigation)
+
+Expand Production section:
+
+- Work Order
+- Production Screen (Barcode)
+- Machine Status
+
+Keep icons and modern styling.
+
+---
+
+🎨 8. Design Details
+
+- Keep dark sidebar (navy gradient)
+- Use soft shadows and rounded cards
+- Maintain clean typography
+- Use modern SaaS UI style
+- Add subtle hover effects
+
+---
+
+⚙️ Notes:
+- This is still a UI prototype (no backend)
+- Focus on clarity and usability for factory workers and managers
+- Design must feel like a real ERP system used in manufacturing
